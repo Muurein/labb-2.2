@@ -1,8 +1,8 @@
-import { Entity, PrimaryGeneratedColumn, Column } from "typeorm";
+import { Entity, PrimaryGeneratedColumn, Column, OneToMany } from "typeorm";
 
 @Entity() 
 export class Game {
-    @PrimaryGeneratedColumn("uuid")
+    @PrimaryGeneratedColumn()
     id: number;
 
     @Column("varchar", { length: 200 })
@@ -20,4 +20,7 @@ export class Game {
     @Column({ default: false })
     completed: boolean;
 
+    
+    //relationer
+    //det finns inga relationer eftersom det bara finns en tabell
 }

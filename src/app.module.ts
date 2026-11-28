@@ -24,7 +24,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
       host: 'localhost',
       port: 3306,
       username: 'root',
-      password: 'root',
+      password: '',
       database: 'labb2',
       entities: [Game],
       synchronize: true

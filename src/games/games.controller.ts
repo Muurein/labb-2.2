@@ -24,8 +24,8 @@ export class GamesController {
     return this.gamesService.create(createGameDto);
   }
 
-  //PUT
-  @Put(':id')
+  //PATCH
+  @Patch(':id')
   update(@Param('id') id: string, @Body() updateGameDto: UpdateGameDto) {
     return this.gamesService.update(+id, updateGameDto);
   }
