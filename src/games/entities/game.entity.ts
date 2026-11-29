@@ -11,7 +11,7 @@ export class Game {
     @Column()
     genre: string;
 
-    @Column()
+    @Column("int")
     releaseYear: number;
 
     @Column({ default: false })

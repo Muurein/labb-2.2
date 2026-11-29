@@ -31,6 +31,8 @@ export class GamesService {
     if(!game) {
       throw new NotFoundException("Spelet hittades inte");
     }
+
+    return game;
   }
 
 

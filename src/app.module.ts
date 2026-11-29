@@ -1,7 +1,5 @@
 import { Module } from '@nestjs/common';
 import { createObserveModule } from '@nestjs/observe';
-import { AppController } from './app.controller.js';
-import { AppService } from './app.service.js';
 import { GamesModule } from './games/games.module.js';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { Game } from './games/entities/game.entity.js';
@@ -30,7 +28,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
       synchronize: true
     }),
   ],
-  controllers: [AppController],
-  providers: [AppService],
+  controllers: [],
+  providers: [],
 })
 export class AppModule {}
